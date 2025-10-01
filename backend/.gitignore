@@ -1,0 +1,82 @@
+############################
+# Build/Artifact
+############################
+bin/
+obj/
+out/
+artifacts/
+publish/
+*.exe
+*.dll
+*.pdb
+*.cache
+*.log
+
+############################
+# Test/Coverage
+############################
+TestResults/
+*.trx
+.coverage
+.coveragexml
+.coverlet/
+coverage*
+coverage.lcov
+
+############################
+# User/Local Environment File
+############################
+*.user
+*.suo
+*.rsuser
+*.userosscache
+*.sln.docstates
+
+# ASP.NET Core local setting
+appsettings.*.local.json
+appsettings.Local.json
+secrets.json
+
+# dotenv
+.env
+.env.*.local
+.env.local
+
+############################
+# Package/Dependency Cache
+############################
+node_modules/
+wwwroot/dist/
+wwwroot/build/
+
+############################
+# IDE/Tool
+############################
+# Visual Studio / VS Code
+.vs/
+.vscode/
+
+# JetBrains Rider
+.idea/
+*.sln.iml
+
+# ReSharper
+_ReSharper*/
+*.[Rr]e[Ss]harper
+*.DotSettings.user
+
+# NCrunch
+*.ncrunch*
+_*/nCrunchTemp_*
+
+############################
+# OS/etc
+############################
+.DS_Store
+Thumbs.db
+
+############################
+# Docker/Container
+############################
+docker-compose.*.override.yml
+*.stackdump
